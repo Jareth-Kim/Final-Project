@@ -101,7 +101,7 @@ const config = {
     plugins: {
       title: {
         display: true,
-        text: 'Why don't people vote?'
+        text: "Why don't people vote?"
       },
     },
     responsive: true,
