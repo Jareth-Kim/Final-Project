@@ -1,0 +1,75 @@
+<!--
+
+Jareth Kim
+
+12/6/26
+
+-->
+
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Move the Votes</title>
+		<link rel = "stylesheet" href = "style.css">
+		<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+	</head>
+	<body>
+		<main class="fades">
+			<h1>Move the Votes!</h1>
+			<h2>How do you get people to go to the polls?</h2>
+			<p>In terms of voter mobilization, America has consistently been on the lower end of voter turnout worldwide. Even when limiting to developed democracies, the United States has trailed behind its peers in Australia, South Korea, Uruguay, Sweden, and others.</p>
+
+			<p>So how are we going to fix that?</p>
+			<hr>
+			<h2>Why don't people vote?</h2>
+			<p>There are a lot of factors that contribute to the lack of voting in the US.</p>
+
+			<canvas id="whyNoVote" width="1200" height="600"></canvas>
+
+			<p>In 2024, the largest factor that dissuaded voters from going to the polls is simple disinterest, sitting around 20%. Closely following behind were schedule conflicts at 18% and disillusionment with the available candidates at 15%. However, aside from these responses, there are quite a number of institutional mechanisms behind US elections which tend to contribute to voters not showing up to the polls.</p>
+			<div class="div1">
+			<h3>Voter Registration</h3>
+			<p>The US is one of the only Western democracies which does not automatically register you to vote once you are eligible; rather, voters have to go out of their way to register to vote, an effort which many consider to be too annoying to deal with.</p>
+
+			<h3>Winner-Take-All Elections</h3>
+			<p>The Electoral College allows states to determine how they assign their delegates in the presidential election; most states elect to hold the presidential election in a "winner-take-all" format. Essentially, whichever party gets a majority of the vote, no matter how small, will gain all of the corresponding delegates. This makes party voters in states heavily aligned with the other party feel as if their vote does not matter, as without majority representation, their voice will go unheard.</p>
+
+			<h3>No Time to Vote</h3>
+			<p>The US does not require jobs to give employees time off during election season. This means that since presidential elections are always held during the work week, many people cannot vote unless they vote early or take a vacation to do so, since they risk losing their income from taking the day off to vote.</p>
+			</div>
+			<hr>
+			<h2>How should we fix this?</h2>
+			<p>There are quite a few ways to incintivize voting, but the biggest ones are institutional in nature.</p>
+			<div class="div1">
+			<dl>
+				<dt><b>Make Election Day a Federal Holiday.</b></dt>
+				<dd>This will help to address the 18% of registered voters who could not afford to leave work to vote. By making Election Day a federally mandated holiday, employers will be forced to give their employees time to go to the polls.</dd>
+				<dt><b>Automatic Registration.</b></dt>
+				<dd>Instead of forcing people to go out of their way to register to vote (alongside frequent and silent purging of voter rolls which forces people to constantly check if they're still eligible to vote), voters will automatically be registered to vote once they are of age, removing the red tape involved in participating in elections.</dd>
+				<dt><b>Electoral Reform.</b></dt>
+				<dd>The unfair advantages and strange systems of the electoral college is a big reason why people believe their vote will not matter; why does your vote matter when the rest of your state is already voting one way? The repeal of the electoral college may cause those who initially viewed the elections as unfair to reconsider voting, increasing the likelyhood that they go to the polls.</dd>
+			</dl>
+			</div>
+			<p>And that's not to mention all of the other ways that other countries get their citizens to vote; from certain nations making voting a mandatory requirement and turning non-voting into a fineable offence, to Australia's famous poll booth sausage rolls that get handed out to everyone who submits a ballot, there are quite a number of methods to make the act of voting something that people would rather do.</p>
+
+			<h2>What can you do about it?</h2>
+			<p>Even without sweeping institutional reforms, there are ways for you to go out and encourage people to vote.</p>
+			<div class="div1">
+			<ul>
+				<li>Remind people when elections are happening and where their local polling places are. Keep your community up to date on their local elections.</li>
+				<li>Stress the importance of an election or particular issue. People are more likely to vote when they believe it to be urgent or necessary, especially if it's personal to them.</li>
+				<li>Help people plan when they're going to vote and through what means (mail-in ballots, in-person voting). The more specifically they plan to vote, the more likely it is that they'll remember to vote in the first place.</li>
+				<li>Remind people to check their registration status. Voter roll purges are frequent and often done without warning or notice, which leads to many people missing out on election day because they were purged and never renewed their registration.</li>
+				<li>Double or triple your efforts when the deadlines are close; people are more likely to pay attention during the media buzz around election day, giving more weight to efforts to get them to go out and vote before it's too late.</li>
+			</ul>
+			</div>
+			<hr>
+			<p>In these turbulent times, every vote could mean the difference between a win and a loss in a state. Making sure that as many people vote as possible is the only way to guarentee that the voice of the people is heard. Encourage people to vote, make sure everyone has access to the polls, and make sure to call your representatives to encourage them to seek election reforms in legislature. Every election is a chance to change the status quo; don't let such a large oppertunity pass you by.</p>
+		</main>
+		<footer>
+			<p>Author: Jareth Kim</p>
+			<p>Data and research collected from: USAFacts.org, NonprofitVOTE, World Population Review.</p>
+		</footer>
+		<script type="module" src="script.js"></script>
+	</body>
+</html>
