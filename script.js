@@ -34,62 +34,62 @@ const data2 = {
     {
       label: dG[0],
       data: makeDatasets(0),
-      backgroundColor: Utils.CHART_COLORS.red,
+      backgroundColor: 'rgb(255, 99, 132)',
     },
     {
       label: dG[1],
       data: makeDatasets(1),
-      backgroundColor: Utils.CHART_COLORS.blue,
+      backgroundColor: 'rgb(54, 162, 235)',
     },
     {
       label: dG[2],
       data: makeDatasets(2),
-      backgroundColor: Utils.CHART_COLORS.green,
+      backgroundColor: 'rgb(201, 203, 207)',
     },
     {
       label: dG[3],
       data: makeDatasets(3),
-      backgroundColor: Utils.CHART_COLORS.orange,
+      backgroundColor: 'rgb(255, 99, 132)',
     },
     {
       label: dG[4],
       data: makeDatasets(4),
-      backgroundColor: Utils.CHART_COLORS.yellow,
+      backgroundColor: 'rgb(54, 162, 235)',
     },
     {
       label: dG[5],
       data: makeDatasets(5),
-      backgroundColor: Utils.CHART_COLORS.purple,
+      backgroundColor: 'rgb(201, 203, 207)',
     },
     {
       label: dG[6],
       data: makeDatasets(6),
-      backgroundColor: Utils.CHART_COLORS.green,
+      backgroundColor: 'rgb(255, 99, 132)',
     },
     {
       label: dG[7],
       data: makeDatasets(7),
-      backgroundColor: Utils.CHART_COLORS.red,
+      backgroundColor: 'rgb(54, 162, 235)',
     },
     {
       label: dG[8],
       data: makeDatasets(8),
-      backgroundColor: Utils.CHART_COLORS.blue,
+      backgroundColor: 'rgb(201, 203, 207)',
     },
     {
       label: dG[9],
       data: makeDatasets(9),
-      backgroundColor: Utils.CHART_COLORS.yellow,
+      backgroundColor: 'rgb(255, 99, 132)',
     },
     {
       label: dG[10],
       data: makeDatasets(10),
-      backgroundColor: Utils.CHART_COLORS.orange,
+      backgroundColor: 'rgb(54, 162, 235)',
     },
     {
       label: dG[11],
       data: makeDatasets(11),
-      backgroundColor: Utils.CHART_COLORS.purple,
+      backgroundColor: 'rgb(201, 203, 207)',
     }
   ]
 };
