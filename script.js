@@ -21,7 +21,7 @@ function makeDatasets(ind) {
 		let value = d[ind];
 		val.push([year, value]);
 		inc++;
-	}
+	});
 	return val;
 }
 
