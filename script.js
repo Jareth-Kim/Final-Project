@@ -1,4 +1,10 @@
+/*
 
+Jareth Kim
+
+12/6/26
+
+*/
 
 const ctx2 = document.getElementById('whyNoVote');
 
