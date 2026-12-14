@@ -47,47 +47,47 @@ const data2 = {
     {
       label: dG[3],
       data: makeDatasets(3),
-      backgroundColor: 'rgb(255, 99, 132)',
+      backgroundColor: 'rgb(255, 99, 255)',
     },
     {
       label: dG[4],
       data: makeDatasets(4),
-      backgroundColor: 'rgb(54, 162, 235)',
+      backgroundColor: 'rgb(54, 54, 54)',
     },
     {
       label: dG[5],
       data: makeDatasets(5),
-      backgroundColor: 'rgb(201, 203, 207)',
+      backgroundColor: 'rgb(255, 150, 255)',
     },
     {
       label: dG[6],
       data: makeDatasets(6),
-      backgroundColor: 'rgb(255, 99, 132)',
+      backgroundColor: 'rgb(125, 0, 0)',
     },
     {
       label: dG[7],
       data: makeDatasets(7),
-      backgroundColor: 'rgb(54, 162, 235)',
+      backgroundColor: 'rgb(0, 53, 235)',
     },
     {
       label: dG[8],
       data: makeDatasets(8),
-      backgroundColor: 'rgb(201, 203, 207)',
+      backgroundColor: 'rgb(201, 0, 207)',
     },
     {
       label: dG[9],
       data: makeDatasets(9),
-      backgroundColor: 'rgb(255, 99, 132)',
+      backgroundColor: 'rgb(0, 0, 132)',
     },
     {
       label: dG[10],
       data: makeDatasets(10),
-      backgroundColor: 'rgb(54, 162, 235)',
+      backgroundColor: 'rgb(54, 0, 54)',
     },
     {
       label: dG[11],
       data: makeDatasets(11),
-      backgroundColor: 'rgb(201, 203, 207)',
+      backgroundColor: 'rgb(0, 0, 0)',
     }
   ]
 };
