@@ -15,7 +15,7 @@ const dD = [
 
 function makeDatasets(ind) {
 	let val = [];
-	dD.forEach(d, => {
+	dD.forEach((d) => {
 		val.push({2004 + ind, d[ind]});
 	}
 	return val;
